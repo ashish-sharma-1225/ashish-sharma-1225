@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Primary SEO Meta Tags -->
+  <title>S. Ashish Sharma | AI &amp; Full-Stack Software Engineer</title>
+  <meta name="description"
+    content="Portfolio of S. Ashish Sharma — AI &amp; Full-Stack Software Engineer experienced in LLM agents, RAG pipelines, Python backends, REST APIs, and SQL databases.">
+  <meta name="keywords"
+    content="S. Ashish Sharma, Portfolio, AI Engineer, Full Stack Software Engineer, LLM Agents, RAG Pipelines, Python, FastAPI, Java, TypeScript, Jai Shriram Engineering College">
+
+  <!-- FontAwesome Icons for UI glyphs -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Custom Cinematic Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Cursor responsive ambient glow backlight -->
+  <div id="cursor-bg-glow"></div>
+
+  <!-- 2D Canvas monochrome particles overlay layer -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- NAVIGATION HEADER navbar -->
+  <header class="header-nav">
+    <div class="container">
+      <nav class="navbar" id="navbar">
+        <a href="#" class="logo" id="nav-logo">ASHISH.DEV</a>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#about" class="nav-link" id="link-about">ABOUT</a>
+          <a href="#skills" class="nav-link" id="link-skills">SKILLS</a>
+          <a href="#timeline" class="nav-link" id="link-timeline">EXPERIENCE</a>
+          <a href="#achievements" class="nav-link" id="link-achievements">ACHIEVEMENTS</a>
+          <a href="#projects" class="nav-link" id="link-projects">PROJECTS</a>
+          <a href="#contact" class="nav-link" id="link-contact">CONTACT</a>
+        </div>
+
+        <div class="audio-control-wrapper magnetic-target" id="audio-toggle-btn" aria-label="Toggle ambient chimes">
+          <div class="sound-wave">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+          <span class="audio-text">SOUND OFF</span>
+        </div>
+
+        <button class="menu-toggle-btn" aria-label="Open mobile menu" id="btn-menu-toggle">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section class="hero" id="hero">
+
+    <!-- Glow Depth overlay effect behind centerpiece -->
+    <div class="hero-glow-depth"></div>
+
+    <!-- Drifting background squares particles -->
+    <div class="floating-bg-blocks">
+      <div class="pixel-block-particle" style="left: 10%; top: 20%; animation-duration: 22s; animation-delay: 0s;">
+      </div>
+      <div class="pixel-block-particle" style="left: 40%; top: 15%; animation-duration: 25s; animation-delay: 4s;">
+      </div>
+      <div class="pixel-block-particle" style="left: 70%; top: 30%; animation-duration: 28s; animation-delay: 2s;">
+      </div>
+      <div class="pixel-block-particle" style="left: 85%; top: 10%; animation-duration: 20s; animation-delay: 6s;">
+      </div>
+    </div>
+
+    <div class="container" style="position: relative; z-index: 5; width: 100%;">
+      <div class="hero-grid">
+
+        <!-- Left Texts Stack -->
+        <div class="hero-left-block">
+          <span class="hero-label">AI &amp; FULL-STACK SOFTWARE ENGINEER | B.E. CSE</span>
+          <h1 class="hero-title">
+            <span class="hero-pfp-container magnetic-target">
+              <img src="pfp.jpg" alt="S. Ashish Sharma" class="hero-pfp" id="hero-pfp-img">
+            </span>
+            S. ASHISH SHARMA
+          </h1>
+
+          <div class="typing-block">
+            <span>I AM A <span id="typed-text"></span><span class="typing-cursor">_</span></span>
+          </div>
+
+          <div class="hero-text-content">
+            <p class="hero-tagline">
+              "Computer Science Engineering undergraduate experienced in building production LLM agents, Retrieval-Augmented Generation (RAG) pipelines, and automated resume-ranking systems."
+            </p>
+            <p class="hero-desc">
+              Skilled in Python backends, REST APIs, and SQL databases, with a track record of shipping end-to-end AI and full-stack applications.
+            </p>
+          </div>
+
+          <!-- Explorer pill arrow CTA -->
+          <div class="explore-actions-group">
+            <a href="#projects" class="explore-label-link" id="btn-explore-projects">
+              <span class="explore-label">Explore Projects →</span>
+            </a>
+          </div>
+
+          <!-- Creative Interactive Hero Control Console -->
+          <div class="hero-terminal" id="hero-terminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+              </div>
+              <span class="terminal-tab">ashish@root:~</span>
+            </div>
+            <div class="terminal-body" id="hero-terminal-body">
+              <div class="terminal-line welcome">System status: ONLINE. Type code query below.</div>
+              <div class="terminal-line output" id="hero-terminal-output">Ready to inspect. Click recommendations or input text...</div>
+              <div class="terminal-quick-cmds">
+                <button type="button" class="terminal-cmd-btn" data-cmd="/about">/about</button>
+                <button type="button" class="terminal-cmd-btn" data-cmd="/skills">/skills</button>
+                <button type="button" class="terminal-cmd-btn" data-cmd="/projects">/projects</button>
+                <button type="button" class="terminal-cmd-btn" data-cmd="/clear">/clear</button>
+              </div>
+            </div>
+            <form class="terminal-input-wrapper" id="hero-terminal-form">
+              <span class="terminal-prompt">$</span>
+              <input type="text" id="hero-terminal-input" class="terminal-input-field" placeholder="help" autocomplete="off" />
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Metric Scroller bar -->
+      <div class="hero-bottom-bar">
+        <div class="bottom-scroller-progress">
+          <span>01</span>
+          <div class="progress-segment-line">
+            <div class="progress-segment-fill"></div>
+          </div>
+          <span>05</span>
+        </div>
+        <div class="bottom-tagline">@ashishsharma</div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- SCROLLABLE CONTAINER BELOW HERO -->
+  <main style="background-color: var(--bg-scroll); position: relative; z-index: 10; padding-top: 4rem;">
+
+    <!-- 2. ABOUT SECTION -->
+    <section class="container glass-card scroll-fade-up" id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-bio">
+          <p style="margin-bottom: 1.25rem;">
+            I am a <strong>B.E. Computer Science and Engineering</strong> undergraduate at <strong>Jai Shriram Engineering College</strong> (2024 – 2028 | CGPA: 8.09).
+          </p>
+          <p style="margin-bottom: 1.5rem;">
+            Experienced in building production LLM agents, Retrieval-Augmented Generation (RAG) pipelines, and automated resume-ranking systems. Skilled in Python backends, REST APIs, and SQL databases, with a track record of shipping end-to-end AI and full-stack applications.
+          </p>
+
+          <div class="interests-grid">
+            <h3 style="font-family: var(--font-label); font-size: 0.8rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 0.75rem;">Core Competencies</h3>
+            <div class="interests-list">
+              <div class="interest-item">
+                <i class="fas fa-brain" style="color: var(--glow-color);"></i>
+                <span>AI &amp; LLM Engineering</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-server" style="color: var(--glow-color);"></i>
+                <span>Python Backends &amp; REST APIs</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-layer-group" style="color: var(--glow-color);"></i>
+                <span>Full-Stack Web &amp; Mobile</span>
+              </div>
+              <div class="interest-item">
+                <i class="fas fa-database" style="color: var(--glow-color);"></i>
+                <span>SQL &amp; Relational Databases</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inventory style stat box stack -->
+        <div class="stats-stack">
+          <!-- Box 1 -->
+          <div class="stat-box" id="stat-edu">
+            <span class="stat-label">Degree</span>
+            <span class="stat-val">B.E. Computer Science</span>
+          </div>
+          <!-- Box 2 -->
+          <div class="stat-box" id="stat-college">
+            <span class="stat-label">Institution</span>
+            <span class="stat-val">Jai Shriram Eng. College</span>
+          </div>
+          <!-- Box 3 -->
+          <div class="stat-box" id="stat-year">
+            <span class="stat-label">Timeline &amp; Grade</span>
+            <span class="stat-val">2024 - 2028 | CGPA: 8.09</span>
+          </div>
+          <!-- Box 4 -->
+          <div class="stat-box" id="stat-focus">
+            <span class="stat-label">Core Focus</span>
+            <span class="stat-val">AI/LLM &amp; Full-Stack</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section class="container glass-card scroll-fade-up" id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+
+      <div class="skills-grid">
+        <!-- Category 1: AI & LLM Engineering -->
+        <div class="skills-category-card">
+          <div class="skills-category-header">
+            <i class="fas fa-brain skills-category-icon"></i>
+            <h3 class="skills-category-title">AI &amp; LLM Engineering</h3>
+          </div>
+          <div class="skills-pills-row">
+            <span class="skill-pill">LLM Agents</span>
+            <span class="skill-pill">RAG Pipelines</span>
+            <span class="skill-pill">Prompt Engineering</span>
+            <span class="skill-pill">Structured Outputs</span>
+            <span class="skill-pill">Semantic Matching</span>
+            <span class="skill-pill">Embeddings</span>
+            <span class="skill-pill">Hugging Face</span>
+            <span class="skill-pill">Gemini API</span>
+            <span class="skill-pill">MediaPipe</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Backend & Databases -->
+        <div class="skills-category-card">
+          <div class="skills-category-header">
+            <i class="fas fa-server skills-category-icon"></i>
+            <h3 class="skills-category-title">Backend &amp; Databases</h3>
+          </div>
+          <div class="skills-pills-row">
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">FastAPI</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">REST APIs</span>
+            <span class="skill-pill">SQL</span>
+            <span class="skill-pill">MySQL</span>
+            <span class="skill-pill">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Languages & Web -->
+        <div class="skills-category-card">
+          <div class="skills-category-header">
+            <i class="fas fa-code skills-category-icon"></i>
+            <h3 class="skills-category-title">Languages &amp; Web</h3>
+          </div>
+          <div class="skills-pills-row">
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">HTML</span>
+            <span class="skill-pill">CSS</span>
+            <span class="skill-pill">Angular</span>
+            <span class="skill-pill">React Native</span>
+          </div>
+        </div>
+
+        <!-- Category 4: Developer Tools -->
+        <div class="skills-category-card">
+          <div class="skills-category-header">
+            <i class="fas fa-tools skills-category-icon"></i>
+            <h3 class="skills-category-title">Developer Tools</h3>
+          </div>
+          <div class="skills-pills-row">
+            <span class="skill-pill">Git</span>
+            <span class="skill-pill">GitHub</span>
+            <span class="skill-pill">Postman</span>
+            <span class="skill-pill">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TIMELINE / EXPERIENCE & EDUCATION SECTION -->
+    <section class="container glass-card scroll-fade-up" id="timeline">
+      <h2 class="section-title">Experience &amp; Education</h2>
+      <div class="timeline-wrapper">
+        <div class="timeline-item">
+          <div class="timeline-bullet"></div>
+          <div class="timeline-date">OCT 2026</div>
+          <h3 class="timeline-title">AI Engineering Intern</h3>
+          <h4 style="font-family: var(--font-label); font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">Barani Hydraulics India Pvt. Ltd.</h4>
+          <p class="timeline-desc">Developed an end-to-end Retrieval-Augmented Generation (RAG) diagnostic chatbot using pretrained Hugging Face models to retrieve technical documentation and assist operators with hydraulic machine troubleshooting. Designed structured context retrieval workflows to improve response accuracy and reduce manual lookup time on industrial equipment.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-bullet"></div>
+          <div class="timeline-date">INTERNSHIP</div>
+          <h3 class="timeline-title">Software Engineering Intern</h3>
+          <h4 style="font-family: var(--font-label); font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">Nelavath Software Solutions</h4>
+          <p class="timeline-desc">Engineered the core administrative module of a production web product as a full-stack CRUD application using Java, TypeScript, and MySQL. Built and integrated RESTful backend APIs with responsive frontend interfaces to streamline internal data management.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-bullet"></div>
+          <div class="timeline-date">2024 – 2028</div>
+          <h3 class="timeline-title">B.E. Computer Science and Engineering</h3>
+          <h4 style="font-family: var(--font-label); font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">Jai Shriram Engineering College | CGPA: 8.09</h4>
+          <p class="timeline-desc">Active Member of Google Developer Groups (GDG) on Campus and Event Coordinator for "Code Arena" &amp; Igniter's Club.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-bullet"></div>
+          <div class="timeline-date">2023 – 2024</div>
+          <h3 class="timeline-title">Class XII (Higher Secondary)</h3>
+          <h4 style="font-family: var(--font-label); font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">Sri Kumaran Mt. Hr. Secondary School</h4>
+          <p class="timeline-desc">Completed Class XII with 73%.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-bullet"></div>
+          <div class="timeline-date">2022 – 2023</div>
+          <h3 class="timeline-title">Class X (Secondary)</h3>
+          <h4 style="font-family: var(--font-label); font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0.25rem;">Prema Mt. Hr. Secondary School</h4>
+          <p class="timeline-desc">Completed Class X with 61%.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ACHIEVEMENTS SECTION -->
+    <section class="container glass-card scroll-fade-up" id="achievements">
+      <h2 class="section-title">Achievements &amp; Leadership</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <i class="fas fa-trophy achievement-icon"></i>
+          <div class="achievement-details">
+            <h4>1st Prize — "Code 2 Break"</h4>
+            <p>Won 1st Prize in the "Code 2 Break" Code Debugging Competition at Jansons Institute of Technology.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-award achievement-icon"></i>
+          <div class="achievement-details">
+            <h4>2nd Prize — "Techer Suits"</h4>
+            <p>Won 2nd Prize in "Techer Suits" technical competition at PSG College of Technology.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-star achievement-icon"></i>
+          <div class="achievement-details">
+            <h4>Best Outperforming Student Award</h4>
+            <p>Recognized for excellence in inter-collegiate technical competitions.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-users achievement-icon"></i>
+          <div class="achievement-details">
+            <h4>Active Member, GDG on Campus</h4>
+            <p>Actively contributing and participating in Google Developer Groups (GDG) on Campus.</p>
+          </div>
+        </div>
+        <div class="achievement-card">
+          <i class="fas fa-bullhorn achievement-icon"></i>
+          <div class="achievement-details">
+            <h4>Event Coordinator</h4>
+            <p>Event Coordinator for "Code Arena" &amp; Igniter's Club.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROJECTS SECTION -->
+    <section class="container glass-card scroll-fade-up" id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1 -->
+        <article class="project-card" id="proj-ranker">
+          <div class="project-card-content">
+            <h3 class="project-title">AI-Powered Resume Ranker</h3>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <p class="project-desc">
+              Built an end-to-end candidate matching and ranking engine for HR professionals to evaluate and score resumes against job descriptions using automated document parsing and keyword-matching algorithms.
+            </p>
+            <div class="project-card-actions">
+              <a href="https://github.com/ashish-sharma-1225/AI-Resume-Ranker" target="_blank" rel="noreferrer" class="project-repo-link">
+                <i class="fab fa-github"></i> Repository
+              </a>
+              <button class="inspect-toggle-btn magnetic-target" data-project="ranker">Inspect CLI →</button>
+            </div>
+          </div>
+          <div class="project-inspect-screen" id="inspect-ranker">
+            <div class="inspect-screen-header">
+              <span class="inspect-title">ai-resume-ranker.log</span>
+              <button class="inspect-close-btn">&times;</button>
+            </div>
+            <div class="inspect-terminal-output" id="output-ranker"></div>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card" id="proj-chatbot">
+          <div class="project-card-content">
+            <h3 class="project-title">Institutional AI Chatbot</h3>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Gemini API</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <p class="project-desc">
+              Deployed a live conversational AI agent on the college web portal using Google's Gemini API to handle student and parent inquiries with engineered prompt workflows and structured response handling.
+            </p>
+            <div class="project-card-actions">
+              <button class="inspect-toggle-btn magnetic-target" data-project="chatbot" style="margin-left: auto;">Inspect CLI →</button>
+            </div>
+          </div>
+          <div class="project-inspect-screen" id="inspect-chatbot">
+            <div class="inspect-screen-header">
+              <span class="inspect-title">institutional-chatbot.log</span>
+              <button class="inspect-close-btn">&times;</button>
+            </div>
+            <div class="inspect-terminal-output" id="output-chatbot"></div>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card" id="proj-homerental">
+          <div class="project-card-content">
+            <h3 class="project-title">House Rental Platform (Broker-less Ecosystem)</h3>
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+            </div>
+            <p class="project-desc">
+              Architected a centralized full-stack platform with role-based administrative workflows and relational MySQL database design to manage tenant and property owner interactions.
+            </p>
+            <div class="project-card-actions">
+              <a href="https://github.com/ashish-sharma-1225/house-rent-admin-module" target="_blank" rel="noreferrer" class="project-repo-link">
+                <i class="fab fa-github"></i> Repository
+              </a>
+              <button class="inspect-toggle-btn magnetic-target" data-project="homerental">Inspect CLI →</button>
+            </div>
+          </div>
+          <div class="project-inspect-screen" id="inspect-homerental">
+            <div class="inspect-screen-header">
+              <span class="inspect-title">house-rental-platform.log</span>
+              <button class="inspect-close-btn">&times;</button>
+            </div>
+            <div class="inspect-terminal-output" id="output-homerental"></div>
+          </div>
+        </article>
+
+        <!-- Project Card 4 -->
+        <article class="project-card" id="proj-auraedit">
+          <div class="project-card-content">
+            <h3 class="project-title">Aura Edit (AI Video Editor)</h3>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Hugging Face</span>
+              <span class="project-tag">MediaPipe</span>
+              <span class="project-tag">Gradio</span>
+            </div>
+            <p class="project-desc">
+              Built a local AI processing pipeline utilizing Hugging Face and MediaPipe models for automated face and emotion detection to generate vertical short-form edits.
+            </p>
+            <div class="project-card-actions">
+              <button class="inspect-toggle-btn magnetic-target" data-project="auraedit" style="margin-left: auto;">Inspect CLI →</button>
+            </div>
+          </div>
+          <div class="project-inspect-screen" id="inspect-auraedit">
+            <div class="inspect-screen-header">
+              <span class="inspect-title">aura-edit-pipeline.log</span>
+              <button class="inspect-close-btn">&times;</button>
+            </div>
+            <div class="inspect-terminal-output" id="output-auraedit"></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="container glass-card scroll-fade-up" id="contact">
+      <h2 class="section-title" style="text-align: center;">Get In Touch</h2>
+
+      <div class="contact-module">
+
+        <!-- Direct Contact Cards -->
+        <div class="contact-info-cards">
+          <a href="mailto:ashishsharmadev2512@gmail.com" class="contact-info-card">
+            <i class="fas fa-envelope contact-info-icon"></i>
+            <div class="contact-info-text">
+              <span>Email</span>
+              <strong>ashishsharmadev2512@gmail.com</strong>
+            </div>
+          </a>
+
+          <a href="tel:+919361288607" class="contact-info-card">
+            <i class="fas fa-phone contact-info-icon"></i>
+            <div class="contact-info-text">
+              <span>Phone</span>
+              <strong>+91-9361288607</strong>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/ashishsharma-cse" target="_blank" rel="noreferrer" class="contact-info-card">
+            <i class="fab fa-linkedin contact-info-icon"></i>
+            <div class="contact-info-text">
+              <span>LinkedIn</span>
+              <strong>ashishsharma-cse</strong>
+            </div>
+          </a>
+
+          <a href="https://github.com/ashish-sharma-1225" target="_blank" rel="noreferrer" class="contact-info-card">
+            <i class="fab fa-github contact-info-icon"></i>
+            <div class="contact-info-text">
+              <span>GitHub</span>
+              <strong>ashish-sharma-1225</strong>
+            </div>
+          </a>
+        </div>
+
+        <div class="terminal-panel" id="terminal-panel">
+          <form id="contact-form" class="terminal-form">
+            <div id="terminal-status" class="terminal-status-output"></div>
+
+            <div class="terminal-group">
+              <label for="name">--user</label>
+              <input type="text" id="name" name="name" class="terminal-field" placeholder="Enter your name" required>
+            </div>
+
+            <div class="terminal-group">
+              <label for="email">--email</label>
+              <input type="email" id="email" name="email" class="terminal-field" placeholder="Enter your email" required>
+            </div>
+
+            <div class="terminal-group">
+              <label for="message">--payload</label>
+              <textarea id="message" name="message" class="terminal-field" placeholder="Enter your message..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="pill-btn" id="btn-terminal-submit" style="align-self: flex-start;">
+              Send Message →
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER & SOCIALS SECTION -->
+  <footer class="container app-footer">
+
+    <!-- Minimal text social links -->
+    <div class="socials-inline-list">
+      <a href="https://github.com/ashish-sharma-1225" target="_blank" rel="noreferrer" class="social-item" id="social-github">GitHub</a>
+      <a href="https://www.linkedin.com/in/ashishsharma-cse" target="_blank" rel="noreferrer" class="social-item"
+        id="social-linkedin">LinkedIn</a>
+      <a href="mailto:ashishsharmadev2512@gmail.com" class="social-item" id="social-email">Email</a>
+    </div>
+
+    <span>&copy; 2026 S. Ashish Sharma. All rights reserved.</span>
+    <span>AI &amp; Full-Stack Software Engineer</span>
+  </footer>
+
+  <!-- Custom smooth cursor elements -->
+  <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+  <div class="custom-cursor-outline" id="custom-cursor-outline"></div>
+
+  <!-- Client engine interactive scripting -->
+  <script src="script.js"></script>
+</body>
+
+</html>
